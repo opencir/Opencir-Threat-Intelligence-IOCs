@@ -1,16 +1,15 @@
 {
-  "run_at": "2026-11-01T04:55:11Z",
-  "total_raw": 3161,
-  "total_valid": 2605,
-  "total_deduped": 2387,
-  "filtered": 556,
-  "duplicates_removed": 218,
+  "run_at": "2026-12-01T14:51:21Z",
+  "total_raw": 3146,
+  "total_valid": 2622,
+  "total_deduped": 2452,
+  "filtered": 524,
+  "duplicates_removed": 170,
   "by_type": {
-    "cve": 1786,
-    "domain": 284,
-    "url": 53,
-    "ip": 61,
-    "hash": 199,
-    "email": 4
+    "cve": 1833,
+    "domain": 283,
+    "url": 48,
+    "ip": 73,
+    "hash": 215
   }
 }

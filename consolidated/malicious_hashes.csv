@@ -1,197 +1,210 @@
 hash,type,malware,source,first_seen
-0020d23b0f9c5e6851a7f737af73fd143175ee47054931166369edd93338538a,sha256,,"microsoft-security-research,microsoft-threat-intel",Crypto Clipper Worm
+0020d23b0f9c5e6851a7f737af73fd143175ee47054931166369edd93338538a,sha256,,microsoft-security-research,Crypto Clipper Worm
+006510ce1da2b7410376f0788c19e55616eb4bcc30072d25b7d0871dc32aa11c,sha256,,microsoft-threat-intel,Inno second-stage runner
 0215f734867bd71c57ff5c524d8cc670be5b4f1861b2c390cf46d18784a53624,sha256,,"microsoft-security-research,microsoft-threat-intel",StealC
 026478003fe354134c03acf6890e7d3b153ba08a836eca42350db48f213872ab,sha256,,microsoft-threat-intel,Malicious DLL (dui70.dll)
 02f2ce03a2650f17bfe6e8744eebbf58522016cbdb92af8f2217b5dd4a1ad550,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
 032b529fac61e550f5dc9489686f519b82d64625fa05a8d9ecf8ba8be9b2ad22,sha256,,microsoft-threat-intel,Malicious DLL (dui70.dll)
 03ac2a8b752605d1d7710979c17ff18b03dd978203ba23ba97fd8ce3d6f897ea,sha256,,microsoft-threat-intel,"cook.py, Windows wheel variant"
 04ec44f2618460f5c77c5e56014a512cc03a123c9c5b6b6b1273e2a1681ac2e1,sha256,,"microsoft-security-research,microsoft-threat-intel",PE payload (xmnrwv9l.exe) — Same hash in both waves
-062bb28765fbaa11f8cc341fa16e2c7f942a122d929cb41f4a0f755b4429f246,sha256,,microsoft-threat-intel,autorun.dll loaded by legit EXE via DLL sideloading
 06a2888c1f07119873ccb051221bd8717281494b33585f4242556e6e5e227969,sha256,,"microsoft-security-research,microsoft-threat-intel",Campaign payload (Wave 1)
 06ad69b9bebad3cc75b594cc5bb1ca0035ea22bb8a683002ca051d948566426b,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
 06c5c14f043aee3bcc5843b5f50909623d5c9a6239a7c1fba9cddad4111469e7,sha256,,microsoft-threat-intel,Initial Access python script
-078163d5c16f64caa5a14784323fd51451b8c831c73396b967b4e35e6879937b,sha256,,microsoft-threat-intel,PsExec binary
 082d733db0687dcd768104972b065d4b58cb1e6043688c6c20fa3702337f36ab,sha256,,"microsoft-security-research,microsoft-threat-intel",2026-07-15
-0a26238f6c516de5885457c93042531aa59bc206a9537cebf5267cedc6c68531,sha256,,"microsoft-security-research,microsoft-threat-intel",2026-04-24
+0a26238f6c516de5885457c93042531aa59bc206a9537cebf5267cedc6c68531,sha256,,microsoft-security-research,2026-04-24
 0aaf7ba346d41ef2f40390436738b001180d5a1c03aa093f121078a9969d9a1a,sha256,,microsoft-threat-intel,litellm-1.107.0-cp310-abi3-macosx_11_0_arm64.whl
-100407796028bf3649752d9d2a67a0e4394d752eb8de86daa42920e814f3fae8,sha256,,"microsoft-security-research,microsoft-threat-intel",Crypto Clipper Worm
+100407796028bf3649752d9d2a67a0e4394d752eb8de86daa42920e814f3fae8,sha256,,microsoft-security-research,Crypto Clipper Worm
 108ef7e628d7a20bd6241a5b57149e27a6061f467123eb64061975559f8f73dc,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
 11420d6d693bf8b19195e6b98fedd03b9bcbc770b6988bc64cb788bfabe1a49d,sha256,,"microsoft-security-research,microsoft-threat-intel",2026-04-14
+12450bafc7a4398040e1ad3a16dbf4dbc79b6a8f83ef306c4f0f73f59886f06c,sha256,,microsoft-threat-intel,SHA-256 for /tmp/.gsn_ora; Hidden file identified as HackTool:Linux/GsNetcat.A!MTB
 1246c5b89ab668c1137f377507bc3e266a98e93248382aa026610ae1e764a497,sha256,,"microsoft-security-research,microsoft-threat-intel",Amadey 5.65
 12c39f052f030a77c0cd531df86ad3477f46d1287b8b98b625d1dcf89385d721,sha256,,"microsoft-security-research,microsoft-threat-intel",FlockWiper
 12d4ccc5c6f8d35cf4f2cf233b7f3e418e863e657d81ff5f5fc9e210005b9484,sha256,,microsoft-threat-intel,litellm-1.107.0-cp310-abi3-win_amd64.whl
-16562974deec80e41ef57a71a6de8c03ceb393005fb1432f8d9d82c61294ef8c,sha256,,microsoft-threat-intel,autorun.dll loaded by legit EXE via DLL sideloading
 18c2090e8a0ae0568af9b87e59eaf8270f23d2909600ed9db91a9444fd8b278f,sha256,,microsoft-threat-intel,Initial ZIP archive (verify_pkg.zip)
 19035c8e2520fb70b3e2ec5338c14311b88a26cc1fb8304a01494260b6b55af1,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
 1a534d04bf30894d20764e91f7e94e0a73f060f0abacc9feeedba427995c83a8,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
-1b2555b09ac62164638f47c8272beb6b0f97186e37d3a54cb84c723ff7a2eee5,sha256,,microsoft-threat-intel,autorun.dll loaded by legit EXE via DLL sideloading
 1bbce8caa94f01c0aaa0b7ddae51553a8a32e1ce53d96d44fe583272aff7ad00,sha256,,microsoft-threat-intel,litellm-1.107.0-cp310-abi3-musllinux_1_2_x86_64.whl
 1c693bcdaf1da636eb21c274b21cc2f6c52c62ddd514700783eee83fe13acb0a,sha256,,"microsoft-security-research,microsoft-threat-intel",Campaign payload (Wave 1)
-1d1bf5e8c1539d2f05b1429235b8f4990f87036774be95157b315a7803dd5526,sha256,,"microsoft-security-research,microsoft-threat-intel",Second stage Powershell Script
+1d1bf5e8c1539d2f05b1429235b8f4990f87036774be95157b315a7803dd5526,sha256,,microsoft-security-research,Second stage Powershell Script
 1f2096ff906915fbf80778f0636446206197351f7e271af97936eeb6f32c179d,sha256,,microsoft-threat-intel,Virtual Disk Image file with file nameDocuments.vhdx; observed in January campaign against Ukraine; contained in 9707a8694e954e9ee13e839d6e5905ce626c0837c7c90da6d1025bfbe152866b
 1f8daffec5945a13a1e9231f4a76655d4c7ef4560d0c64ca3abfe48f38297cbd,sha256,,"microsoft-security-research,microsoft-threat-intel",Campaign payload (Wave 1)
-20db98af3037b197c8a846dbf17b87fc6f049c3e0d9a188f9b9a74d3916dd5e1,sha256,,"microsoft-security-research,microsoft-threat-intel",Crypto Clipper Worm
-221c45a790dec2a296af57969e1165a16f8f49733aeab64c0bbd768d9943badf,sha256,,"microsoft-security-research,microsoft-threat-intel",protocol.cjs
-22b38dad7da097ea03aa28d0614164cd25fafeb1383dbc15047e34c8050f6f67,sha256,,microsoft-threat-intel,Gentlemen ransomware encryptor
+20db98af3037b197c8a846dbf17b87fc6f049c3e0d9a188f9b9a74d3916dd5e1,sha256,,microsoft-security-research,Crypto Clipper Worm
+21306fc5716f95e252388f920314b42f1c8bcc7df67cb4d39da30217b96f4044,sha256,,microsoft-threat-intel,Earlier Inno loader
+221c45a790dec2a296af57969e1165a16f8f49733aeab64c0bbd768d9943badf,sha256,,microsoft-security-research,protocol.cjs
 22ef852f6ebc39ee71235b90648b4b200b385c47d25c79545986493f8c70db69,sha256,,microsoft-threat-intel,Loader staged as ‘systemd-resolved’; installs /usr/sbin/_chronyd and decodes the in-memory stage 2
-23c1e673f315dafa14b73034a90dd3d393a984451ff6601b8be8142be6487b43,sha256,,"microsoft-security-research,microsoft-threat-intel",Crypto Clipper Worm
+23c1e673f315dafa14b73034a90dd3d393a984451ff6601b8be8142be6487b43,sha256,,microsoft-security-research,Crypto Clipper Worm
 24b6e36a09eb2acfc2a95478ca685acb7593b1689be6a4a639fe0d222393cfa7,sha256,,microsoft-threat-intel,Password protected email attachment with file nameUSUBC_Private_Executive_Roundtable_Webex.rar; used in July campaign; Password: LiteRaspberry9415
 24b9ee242f21a73b55f7bb3297eafb33c60840907386b542ed79fc6b72365168,sha256,,"microsoft-security-research,microsoft-threat-intel",24b9ee242f21a73b55f7bb3297eafb33c60840907386b542ed79fc6b72365168
-25270cc429ada8028b5b33220ed412c47907ecceea7377d608fac5af01bed56a,sha256,,"microsoft-security-research,microsoft-threat-intel",2026-04-26
-25e121e3b7d300c0d0075b33e5eca39a3e6a659fb9cfee52b70ef71686628f1b,sha256,,"microsoft-security-research,microsoft-threat-intel",index.js (from @redhat-cloud-services/chrome-2.3.4)
+25270cc429ada8028b5b33220ed412c47907ecceea7377d608fac5af01bed56a,sha256,,microsoft-security-research,2026-04-26
+25e121e3b7d300c0d0075b33e5eca39a3e6a659fb9cfee52b70ef71686628f1b,sha256,,microsoft-security-research,index.js (from @redhat-cloud-services/chrome-2.3.4)
 2a0f053855da59b3b56812e580d7baeba59fc9493694722aa9e3f121ee3363f1,sha256,,"microsoft-security-research,microsoft-threat-intel",StealC
 2e5fd01b7949a45937b853eabcf4b03195614cf84338dcaaa97240d1c5301ddc,sha256,,"microsoft-security-research,microsoft-threat-intel",Campaign payload (Wave 1)
-2ee93ccbcd49ed94c65dcf52e7dcb8f0fa0a443ca24c0e0c7f79152efba657b7,sha256,,microsoft-threat-intel,autorun.dll loaded by legit EXE via DLL sideloading
 30cef3d3d956e83e2c50579cfbe57a49159cccbcc8b0b0422f27d55e1c401ad9,sha256,,"microsoft-security-research,microsoft-threat-intel",Amadey 5.77
 34014776d3d3ff11bc4439b02fd7ac0f02a887eb3a052eeafff236e2f6db8ad1,sha256,,"microsoft-security-research,microsoft-threat-intel",2026-07-15
 342df92235c9dec81203b837addaa38bb85b64b4a48fe71b5303ca86d991991e,sha256,,microsoft-threat-intel,Malicious DLL (dui70.dll)
 34bef04fe88ac9d0aae0475630b1738681d15b94f233ac8aa46eacf5968305fa,sha256,,microsoft-threat-intel,"sitecustomize.py, variant"
-35a6bc44b176a050fd6824904b7604f0f45b0fdfa26bf9500b9e05973b387cfd,sha256,,"microsoft-security-research,microsoft-threat-intel",Crypto Clipper Worm
+35a6bc44b176a050fd6824904b7604f0f45b0fdfa26bf9500b9e05973b387cfd,sha256,,microsoft-security-research,Crypto Clipper Worm
 374c4934b14a1151ea68847c8627c3f1c0b878f4e673bda3f15e4388dfde0187,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
-396cac9e457ec54ff6d3f6311cb5cc1da8054d019ce3ffa1de5741506c7a4ea4,sha256,,"microsoft-security-research,microsoft-threat-intel",Index.js (from redhat-cloud-services/remediations-client)
+396cac9e457ec54ff6d3f6311cb5cc1da8054d019ce3ffa1de5741506c7a4ea4,sha256,,microsoft-security-research,Index.js (from redhat-cloud-services/remediations-client)
 3af9f25a4d45bb4f1ec5627cdbc6703cf3b4be75a892162d299d80ddfb266f42,sha256,,microsoft-threat-intel,2026-08-26T09:43:53
 3c30deb6556a94cfb84ae51798f4aecfae8c7358e55fdb321c5f2376579631cd,sha256,,"microsoft-security-research,microsoft-threat-intel",GigaWiper standalone wiper
+3c7a98f0fdb6235b8076319c74dc1085f7b349b6d750416dd0cadb07d7972ec4,sha256,,microsoft-threat-intel,RelayTrap.cs source
 3d24ac736635e0fa0c5c459c9e18ca09d1ec9a1751a4503130934395609bd7e0,sha256,,microsoft-threat-intel,2026-08-26T09:43:53
 3f66634f103b80412d1d670b91befab2a74425d2ea76d904c4a7ffae2ae94b44,sha256,,"microsoft-security-research,microsoft-threat-intel",Campaign payload (Wave 1)
 3ff5e49fd2f2bd0758467763c44d69e781b7460af84a6e3966e2621bc5bf7096,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
 40f8e774e1e7a484b78c7ae4336bc47aa9cab20dc8e1e67d89838e807975f9b1,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
 4188c6588f3dcda881c3f2d12df580051179a999f040b799af506edeb3211a26,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
 43455f1ff4a623b783da670d052eb77eaaacb0c66a9f1e8508f802bf22e8129e,sha256,,"microsoft-security-research,microsoft-threat-intel",Amadey 5.60
+43b7a5e56f9e6c7b74e1ce2b7b5af63f383084625fcc2d3a5985fa1059e2db95,sha256,,microsoft-threat-intel,Run-Lateral-Full.bat
 440b5385d3838e3f6bc21220caa83b65cd5f3618daea676f271c3671650ce9a3,sha256,,"microsoft-security-research,microsoft-threat-intel",Crucio
+452a210bba4c8d08f7cb7733a816d7220a7fa570a469aea0a997cfc8b594b6a0,sha256,,microsoft-threat-intel,Inno eld0 / eld1 first-stage payload
+454c43d296b1276bde9a4f6ff1da2221cb35ccdb2fc7991bdd572e45bce12a8a,sha256,,microsoft-threat-intel,TRAP-PROOF.bat proof artifact
 462d0c9f67ca522d9e0e4acd245e90b36ce0d5353604a66bb7c43a1ec4a6fcf7,sha256,,microsoft-threat-intel,litellm-1.107.0-cp310-abi3-manylinux_2_28_x86_64.whl
 499d07894f730fb685ee3cbfc1a933e0da93750c1ed25a49b2eb9c32adef156a,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
 49cc0e0c3ec060fb354cacee244d4f297aaefb6db66e67a21262d6c4d2eae1bd,sha256,,"microsoft-security-research,microsoft-threat-intel",Campaign payload (Wave 1)
 49fdcf32bfe837899a84e8938f0d07ae96ddd218a280a09eb60df8d64597bd8f,sha256,,microsoft-threat-intel,2026-08-26T09:43:53
-4a8860240e4231c3a74c81949be655a28e096a7d72f38fbe84e5b37636b98417,sha256,,"microsoft-security-research,microsoft-threat-intel",easy-day-js-1.11.21.tgz (clean bait tarball)
-50eae63d3e24be9ca8803f4b5a0408aef97ee3fab7af018d8c2dde7c359edd65,sha256,,"microsoft-security-research,microsoft-threat-intel",Downloader and backdoor PowerShell script
+4a1dd3cd2ea14368afadf7e9dfdd63b104e3981ef8c85bbb6510919b810af04b,sha256,,microsoft-threat-intel,trapkit\install.ps1
+4a8860240e4231c3a74c81949be655a28e096a7d72f38fbe84e5b37636b98417,sha256,,microsoft-security-research,easy-day-js-1.11.21.tgz (clean bait tarball)
+50659748723e906c8b3d3c0386bd4cf692f693a3e23639398c1a14d0c31fed61,sha256,,microsoft-threat-intel,runnew.cmd
+50eae63d3e24be9ca8803f4b5a0408aef97ee3fab7af018d8c2dde7c359edd65,sha256,,microsoft-security-research,Downloader and backdoor PowerShell script
 518fe65dd349180191d9b258ab24876aaed6613cd657d0b626d1fc24e03a22b6,sha256,,microsoft-threat-intel,Decoded in-memory stage 2; Base-chain command agent
+523fb81fae0c7beba7b5171243cc0dee7a4d04ae0483be9172eef2394a5a2152,sha256,,microsoft-threat-intel,Inno eld0 first-stage payload
 529543b4fe6a4c21d28be56dbf92fcac91d8df808d8518b4275c973fa547ad63,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
-5455341ed1bbe75a664fca2dd0794c508e1874f75360253a7ff5bc119bc92d80,sha256,,"microsoft-security-research,microsoft-threat-intel",2026-04-12
+5455341ed1bbe75a664fca2dd0794c508e1874f75360253a7ff5bc119bc92d80,sha256,,microsoft-security-research,2026-04-12
 54dc7ea54a1317cca0e890a2770630cf7fa6c97813e0cb9d2caa93012b350668,sha256,,"microsoft-security-research,microsoft-threat-intel",setup.mjs(npm tarball preinstall loader)
-56d722b0331bf0aaa86bb37483486c6dff6ad9427fc473ed7c3226c21a9bdd23,sha256,,"microsoft-security-research,microsoft-threat-intel",2026-04-26
+55cd3d36fdcc58016a64398357b2c9724a060da9f0d09266e537a61ec9552e4f,sha256,,microsoft-threat-intel,Later Inno eld2-eld5 payload
+55d141bb2f62c527c3fea3413b8429fed7d52633d0b123b5e611bfa42165229f,sha256,,microsoft-threat-intel,"SHA-256 for /tmp/systemd-remount-d, /usr/bin/systemd-remount-d; Identified as HackTool:Linux/GsNetcat!rfn at both paths; service-like filename"
+56d722b0331bf0aaa86bb37483486c6dff6ad9427fc473ed7c3226c21a9bdd23,sha256,,microsoft-security-research,2026-04-26
 5bf8cf29ac6803e7269b045dea48003af7cfe48bedfc081b57ff9e86cb08971b,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
 5d43abf5c36ea203176d3300ff14af27b4be81810ad2679b3a62b255e3d6e1c8,sha256,,microsoft-threat-intel,Malicious DLL (dui70.dll)
 5db1ecbbb2c90c51d81bda138d4300b90ea5eb2885cce1bd921d692214aecbc6,sha256,,"microsoft-security-research,microsoft-threat-intel",2026-04-14
+5dd3a6ba806ac472663e243cfc1c034c534d5d9a42ec362c3dbf0f8d950148d0,sha256,,microsoft-threat-intel,Stop-LabTrap.bat cleanup-mode launcher
 5f5b25b2e35d404034d0d60975cf1ffbc6f141761ec3f4f15d6f7c6213a056f6,sha256,,"microsoft-security-research,microsoft-threat-intel",Amadey 5.80
+61a672a13f03a9e81f573535ee92b1ed6cb7e848a33a06048865312d4e185ae2,sha256,,microsoft-threat-intel,sc.msi installer package
 633d4cbd496b1094495da89a64f5e6c31a0f6d4d1488411db5b0cba1cfe42001,sha256,,"microsoft-security-research,microsoft-threat-intel",GigaWiper backdoor
 63565f15a99769bbcd527a4d53e5cc259d80e1254463ef9c878c2074685558ae,sha256,,"microsoft-security-research,microsoft-threat-intel",Campaign payload (Wave 1)
-638788afc4f1b5860a328312caf5895abd5f5632d28a4f2a85b09076e270d15d,sha256,,microsoft-threat-intel,preinstall.js (Gen-1 stager)
 6580de3b74fd635a1d7a887b8f6e5b0c9ac9e90d6e20466ad41489203119cca9,sha256,,"microsoft-security-research,microsoft-threat-intel",Campaign payload (Wave 1)
 65a7576c389326b6cdf9c993d0be6e5d50fed9655d1cdf2a3a50f2c21c8ec435,sha256,,microsoft-threat-intel,‘Looptik’ hacktool (GitHub-hosted LPE toolkit)
 668169d35b87bf51324080390b1b1c5ab12bd335cfe5f1a99e3689abd5e02ae6,sha256,,microsoft-threat-intel,litellm-1.107.0-cp310-abi3-manylinux_2_28_aarch64.whl
 67c979dc13961b09f24f85a801e4c918420adca6117c92efbeeeaa68a6344f55,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
-67fc5cf395e28294bbb91ed0e954fdf2e80ebd9119022a115a42c286dc8bacf5,sha256,,"microsoft-security-research,microsoft-threat-intel",Crypto Clipper Worm
-69077fcf940fc5852fb32beed15636756ebc04ac971b7ed71d36251e7ea70a20,sha256,,microsoft-threat-intel,autorun.dll loaded by legit EXE via DLL sideloading
+67fc5cf395e28294bbb91ed0e954fdf2e80ebd9119022a115a42c286dc8bacf5,sha256,,microsoft-security-research,Crypto Clipper Worm
 699e92a9e0edf7835879d5697bc67138c0b137117f459caf1a44df357407cad9,sha256,,microsoft-threat-intel,Password protected email attachment with file nameChatham_London_Conference_2026_Invitation.rar; used in June campaign; Password: LiveCrown8142
 6a89de024ca62536de6f5fc10e49896bb1ac330ca39dce30203afdcc45ae237e,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
 6ab7de2509038edf580aef6229c1c3db17f4da8f2d7d940818faf617d1938244,sha256,,microsoft-threat-intel,agent2.sh
 6cc665057c4a4fe42a309afd3a7fa96cf1af126e9c6e08e56df5105e05378bcc,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
 6e78713b75bd34828d49896176627f7face7aa9036cd874f2e02d9f23a9a9c71,sha256,,"microsoft-security-research,microsoft-threat-intel",6e78713b75bd34828d49896176627f7face7aa9036cd874f2e02d9f23a9a9c71
-7035c2abeb617e828dfda1b119b8544fa9ae15a1d263d18bc5506acaf381f496,sha256,,microsoft-threat-intel,SimpleRunPE.exe binary transferred by the attacker to the device during established ScreenConnect session
+72750d32b440e9f2b6d05ff3d218a561a75d3d75fb976b461fa59897674a7f70,sha256,,microsoft-threat-intel,Earlier Inno second-stage runner
+72966b30bbd87e42c683d2ac7a42bb62021fc14389d508551432ffd70d62f33a,sha256,,microsoft-threat-intel,2026-09-21
 7598727f209d717041db37f7dca271d3a7d328a279890e0e1d55375729aeb86d,sha256,,microsoft-threat-intel,litellm-1.107.0-cp310-abi3-macosx_10_12_x86_64.whl
-7630debd35cac6b7d58c4427695579b3e3a8b1cc462f523234cd6c698882a68c,sha256,,"microsoft-security-research,microsoft-threat-intel",Crypto Clipper Worm
-7787a9a7d8ae393aa32f257d083903c4dc9b97a1e5b0458c4cd480d4f3cb5b05,sha256,,"microsoft-security-research,microsoft-threat-intel",Crypto Clipper Worm
-77d92efe7af3547f71fd41d4a884872d66b1be9499eaa637e91eac866911694d,sha256,,microsoft-threat-intel,setup.mjs (Gen-2 stager)
+7630debd35cac6b7d58c4427695579b3e3a8b1cc462f523234cd6c698882a68c,sha256,,microsoft-security-research,Crypto Clipper Worm
+7787a9a7d8ae393aa32f257d083903c4dc9b97a1e5b0458c4cd480d4f3cb5b05,sha256,,microsoft-security-research,Crypto Clipper Worm
 77fb0e75f4396cb57bbbd28f6dc5310369a87abec9e2acc457aa99a0063ed27a,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
-791efb555eefb7215e96659a1353a97416743b66bdd72705493129c64057d40e,sha256,,"microsoft-security-research,microsoft-threat-intel",2026-04-20
+791efb555eefb7215e96659a1353a97416743b66bdd72705493129c64057d40e,sha256,,microsoft-security-research,2026-04-20
+7a9aca9fdd4dcc13fe497cabdb13ca1e5d6a529271c8aa495e5ca1c1c80271ec,sha256,,microsoft-threat-intel,Panel-Lateral.ps1
 7e0a52885fadee05544a9e99eb18c792bec05900a5e1a66d68f8383decb0e278,sha256,,microsoft-threat-intel,Decoded tunnel private-key file
 7f191632e7320705d154b85204f1ae546b543acbd7e8861229b76f5042b92bdb,sha256,,microsoft-threat-intel,cook.pth
+81cc2baa35b798d6084bd078662fa29ff28df02c46c6ccdb2b43bde97d19f781,sha256,,microsoft-threat-intel,Stage0Loader.ps1
 8351d251cf0b5a0bd82242deaa0a14e3e1394418d55c0f4259dac4303b79fc0c,sha256,,"microsoft-security-research,microsoft-threat-intel",8351d251cf0b5a0bd82242deaa0a14e3e1394418d55c0f4259dac4303b79fc0c
 83e970feb3f10692c164f6889f7a026f135c2433e5bf8e662a6e63a3b81267b7,sha256,,"microsoft-security-research,microsoft-threat-intel",Campaign payload (Wave 1)
 84dc8c82c0a4a4a62552ef826b49fcc86d1a5c4a5d0f2c06665723f93d129d7d,sha256,,microsoft-threat-intel,"cook.pth, variant"
 857c2f283de799faa74b56e862c0a9f96e67aa1b4fa4a9e46395098365b99de3,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
 85b6c424117494d3056e88689dbc94c75e9afdb187a339714043aec0da109f17,sha256,,microsoft-threat-intel,Initial Access Java Script
-8610d4fb0ec5b525071c2aaec4df0f8fcbb3673aba58a7e1959fc44e83c0e2ca,sha256,,"microsoft-security-research,microsoft-threat-intel",2026-04-24
+8610d4fb0ec5b525071c2aaec4df0f8fcbb3673aba58a7e1959fc44e83c0e2ca,sha256,,microsoft-security-research,2026-04-24
 89934cb1494cf0327f0ab82fe644c74caf687814379cad116bd7adaca74c1028,sha256,,"microsoft-security-research,microsoft-threat-intel",Campaign payload (Wave 1)
+8cb5f48bbe70b5248db7f327f3d1ad6649df5c767d2a7e0711ee147fd92e06af,sha256,,microsoft-threat-intel,ToolboxRelayUploader.exe
 8cef760d11d24fc2e9bbd9f770dca5105854f7ece3b0e6948d7c8b7fdd1765ea,sha256,,"microsoft-security-research,microsoft-threat-intel",Amadey 5.73
+8e6912deed82e80bb6bd66f73509d024b1f78b993515366d8317e69a97cff4f4,sha256,,microsoft-threat-intel,Staged toolkit ZIP
 8f32456359f209a63adfd24b94235e1727382ac7f7bb7f2bcaf754e721925b64,sha256,,"microsoft-security-research,microsoft-threat-intel",StealC
 918fa52ae45ed60ba7cc8bdc99c3cbe9ab92e0375ec31fc05d0d4513be11c593,sha256,,"microsoft-security-research,microsoft-threat-intel",2026-07-03
 9383572a30ae5b76fadd0700fbd7a1aa7b05d0b6c8f9cdaef9b30a3e1f65d57d,sha256,,"microsoft-security-research,microsoft-threat-intel",Amadey 5.86
+94b93c649b0ae0281352da9d01761fa9195ab1e6ac7010af3b9ba1646355eb11,sha256,,microsoft-threat-intel,Panel-Lateral-free.ps1
 9706a192e2c1a1faaf0a521daf31c2af60ff4590e3f47bbb4abc227f42af0683,sha256,,"microsoft-security-research,microsoft-threat-intel",GigaWiper backdoor
 9707a8694e954e9ee13e839d6e5905ce626c0837c7c90da6d1025bfbe152866b,sha256,,microsoft-threat-intel,Password protected ZIP attachment with file nameDocuments.zip; observed in January campaign against Ukraine.
 97448688b292bfec6d83b153588076fe59b111c35ac4e42a916238df16a71e2f,sha256,,"microsoft-security-research,microsoft-threat-intel",PHOTO-215746435.png.lnk(Wave 2)
 977b33a9b481cf714946b7d386865cd5d284312aa5ecfa0546c197b1003e1bde,sha256,,"microsoft-security-research,microsoft-threat-intel",StealC
 98825c0c7764f45c891275b2f038ea559e84b340df30b41c2cc77b8d4215c6c8,sha256,,"microsoft-security-research,microsoft-threat-intel",Campaign payload (Wave 1)
 98e504cc7125b79eda5491f40b998605a05f4cd968b961aab4cce7beb074fefe,sha256,,"microsoft-security-research,microsoft-threat-intel",Amadey 5.78
-99231deb373997364381d1eb513d2d42231d418c3a2db9007c5af9bd56ab9371,sha256,,"microsoft-security-research,microsoft-threat-intel",2026-04-26
+99231deb373997364381d1eb513d2d42231d418c3a2db9007c5af9bd56ab9371,sha256,,microsoft-security-research,2026-04-26
 99507f18c4e61fdb109805404bf6a79ea8ce2fddc590ce48d717e97516ab7e8d,sha256,,"microsoft-security-research,microsoft-threat-intel",Amadey 5.70
 9a7b4dcd51d9251c177d323d6aaecdfc86674f69bc1af048dc872926d22aaa24,sha256,,microsoft-threat-intel,Malicious DLL (dui70.dll)
 9b2e65db653ca8575c9b10eefb9a80c6006404812c2ec212bf5675e3c690233b,sha256,,"microsoft-security-research,microsoft-threat-intel",2026-07-15
 9cb68f986043a576e19d32184c583b7d8f571c7219d8dc0065dced1c13f077ef,sha256,,microsoft-threat-intel,2026-05-23
-9d90f54ae36c6c5435d5b8bed40faf54cc91f6db28574a6310b5ffaeb0362e96,sha256,,"microsoft-security-research,microsoft-threat-intel",Crypto Clipper Worm
+9d90f54ae36c6c5435d5b8bed40faf54cc91f6db28574a6310b5ffaeb0362e96,sha256,,microsoft-security-research,Crypto Clipper Worm
 9dd0a3926f96a37eb86cf1ee2310d9be93139cc4ebef3ef9e2efe9531390be25,sha256,,microsoft-threat-intel,"cook.py, variant"
 9f10e3b6e5745784f26d18c38ce01fba054b19749c17260978ac11472564aee2,sha256,,"microsoft-security-research,microsoft-threat-intel",IMG-386443483.png.lnk(Wave 2)
 9fc2570b7cef51c1b8df116d144d11ff4096357be7d2c4c6367cfc2509cf1bcc,sha256,,"microsoft-security-research,microsoft-threat-intel",Math_*.js
-9ff07c9fafa9c03fdf69e4abf6806aa7c938b5480e7e258f227db0719ecd6386,sha256,,microsoft-threat-intel,SimpleRunPE.exe binary transferred by the attacker to the device during established ScreenConnect session
 a03c84ae9e569c04fdd271277f508bba5a299d53c3c0efe0819338d178fe1c5b,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
 a1fdf65020ce4a0f0940c793c6425baf8a0b994ec48b9baaf72788661a9d29f4,sha256,,microsoft-threat-intel,DeadLock ransomware encryptor
-a460d00ef93c8ce70d32e48e55781af66a53328fc2dde45519be196c265de074,sha256,,microsoft-threat-intel,autorun.dll loaded by legit EXE via DLL sideloading
-a7abf1d9d6686af1cefcd60b17a312e7eb8cfe267def1ec34aeab6128c811630,sha256,,"microsoft-security-research,microsoft-threat-intel",Crypto Clipper Worm
+a7abf1d9d6686af1cefcd60b17a312e7eb8cfe267def1ec34aeab6128c811630,sha256,,microsoft-security-research,Crypto Clipper Worm
 a93c946c237b981189d2668d938a9d4d1d9681757e48dae8d9d65ed25b5da657,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
-ae70dd4f6bc0d1c8c2848e4e6b51934626c4818dcb5af99d080ddbd7dc337185,sha256,,"microsoft-security-research,microsoft-threat-intel",easy-day-js-1.11.22.tgz (weaponized tarball)
+ab2c2dd37fdcfe1e7620a57f98c80bd063258bea145adc0cc6a0f8b1e24c6a8f,sha256,,microsoft-threat-intel,Inno eld0 / first-stage payload
+ae70dd4f6bc0d1c8c2848e4e6b51934626c4818dcb5af99d080ddbd7dc337185,sha256,,microsoft-security-research,easy-day-js-1.11.22.tgz (weaponized tarball)
 aea991f694911e321b0ab97534f2ad0291c392c0a43dabff664c563618bd036d,sha256,,microsoft-threat-intel,build_amd64
-b122a9873bedf145ae2a7fd024b5f309007dbb025149f4dc4ac3f7e4f32a36a4,sha256,,"microsoft-security-research,microsoft-threat-intel",setup.cjs (malicious postinstall dropper)
+b122a9873bedf145ae2a7fd024b5f309007dbb025149f4dc4ac3f7e4f32a36a4,sha256,,microsoft-security-research,setup.cjs (malicious postinstall dropper)
 b270bdf8e2274ea1af0a6eed74d8f10e5fe61012d6cc226a43cc7cc7fd9f6292,sha256,,"microsoft-security-research,microsoft-threat-intel",b270bdf8e2274ea1af0a6eed74d8f10e5fe61012d6cc226a43cc7cc7fd9f6292
-b2777b73a4c33ac6a409d475057843be6b5d32262ef28a1f1ff5bb52e3834c5f,sha256,,"microsoft-security-research,microsoft-threat-intel",Crypto Clipper Worm
+b2777b73a4c33ac6a409d475057843be6b5d32262ef28a1f1ff5bb52e3834c5f,sha256,,microsoft-security-research,Crypto Clipper Worm
 b594a42b8f1c6f090327bb9a3361c2d3515537fb7ac8da6b9061b9a3f330e159,sha256,,microsoft-threat-intel,Zimclient2
 b5a3346082ac566b4494e6175f1cd9873b64abe6c902db49bd4e8088876c9ead,sha256,,"microsoft-security-research,microsoft-threat-intel",2026-04-14
 b6122440d0d9cb1eb1ade9933f49214da8c31288de7710c076c2680dfa528465,sha256,,microsoft-threat-intel,"sitecustomize.py, Windows wheel variant"
-b73de25c053c3225a077738a1fcbd9ca6966d7b3cd6f5494a30f0aa0eae55c7e,sha256,,"microsoft-security-research,microsoft-threat-intel",mastra-1.13.1.tgz (compromised CLI tarball)
+b73de25c053c3225a077738a1fcbd9ca6966d7b3cd6f5494a30f0aa0eae55c7e,sha256,,microsoft-security-research,mastra-1.13.1.tgz (compromised CLI tarball)
 b7d1f172ff3feafe65d47fd1cbe0cc249316371ae0e1cbe3a7c741c738b3353d,sha256,,"microsoft-security-research,microsoft-threat-intel",Amadey 5.87
 b7f46b192cd83a1d2487cb048cca645f6e8855b9673d500d50bbdb04eebc6bea,sha256,,"microsoft-security-research,microsoft-threat-intel","bjygtujc.dll(3,072 bytes, compiled .NET, Wave 2)"
 b8d107800403b9197e5b7609ceacd8e4cac1b0f9a1d156e6dacd6c3f7794b36a,sha256,,microsoft-threat-intel,Custom tunnel implant (client.py)
+b93f10f30ee453d1e1c046fec9d141c41d7680be5cd46c3aeb3febe0f4953b4d,sha256,,microsoft-threat-intel,LabConfig.ps1 helper
 b9993a8ad0518849416798cf29668256ccb96598fc4423501ccab5312812653a,sha256,,"microsoft-security-research,microsoft-threat-intel",b9993a8ad0518849416798cf29668256ccb96598fc4423501ccab5312812653a
 ba77feed86bcda49308746421bdc684a432dd5d68c363975b2a3c6831bda3f07,sha256,,microsoft-threat-intel,Malicious DLL (dui70.dll)
 bc8b1b0c80512ba0e8ffccfee5b507df16a3355db1143c3ba81ef42dac1baa6c,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
 bd6805782df15e53581096b99bd6bbb81f4d4a5e2d2b30954df63175a4075be9,sha256,,"microsoft-security-research,microsoft-threat-intel",Campaign payload (Wave 1)
 be99857449d2856dd5a84e21c8a3d5e0e01456adb44062ddec5a6b4970d8d42c,sha256,,"microsoft-security-research,microsoft-threat-intel",2026-07-10
+bedd2297739632da8ee470367295fe976e55be74d628dcaee7fa98121ee530f1,sha256,,microsoft-threat-intel,2026-09-21
 bf28f38122bf20d5fac969cc414daa6a890cdea872d389ca93d2092b6b7773cf,sha256,,microsoft-threat-intel,zimdown2
-bfa149694ec6411c23936311a999163ade54d6f38e2f4b0e3cfb8cb67bd7cfaa,sha256,,microsoft-threat-intel,payload.gz (gzipped Bun stage-2)
 bfaeb987faa6de2b5a5eb63b1233d055215b09b0349a9394f2175fd7cdf385e4,sha256,,"microsoft-security-research,microsoft-threat-intel",2026-07-15
 c2c004a56de2a99f5b06ceb58d8a4b371fb60fd66ff5936786fe8d8037ead208,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
 c2e32d0ce2548aa662c18bf5001911a79fe5b30cf8357132275add02fdcde054,sha256,,microsoft-threat-intel,litellm-1.107.0-cp310-abi3-musllinux_1_2_aarch64.whl
+c438b9a3bb67e2c10eff0d01513422dc17dce7c5508303a680e46f3dcec886ef,sha256,,microsoft-threat-intel,2026-09-21
 c5baa0c16b0074a1e94b48aa0177e9bfc23746aca8a5b42848a6685da85658b5,sha256,,"microsoft-security-research,microsoft-threat-intel","qFWe908J.ps1(419 KB, Wave 2)"
-c7425fbe6c3a4937934215c54027d4b67202d12ab490682fae03498870d66d06,sha256,,microsoft-threat-intel,autorun.dll loaded by legit EXE via DLL sideloading
-c7c5072df9f83f4c440a5c3bb4be1d5f6c67bbf78f196406ca20d27b43b975b8,sha256,,"microsoft-security-research,microsoft-threat-intel",2026-03-13
-c824630154ac4fdfce94ded01f037c305eab51e9bef3f493c60ff3184a640502,sha256,,"microsoft-security-research,microsoft-threat-intel",Crypto Clipper Worm
+c7c5072df9f83f4c440a5c3bb4be1d5f6c67bbf78f196406ca20d27b43b975b8,sha256,,microsoft-security-research,2026-03-13
+c824630154ac4fdfce94ded01f037c305eab51e9bef3f493c60ff3184a640502,sha256,,microsoft-security-research,Crypto Clipper Worm
 c82520eb03c084226be4eafbff46f56dca0aa8804a2a7f23a085a96afe71ef77,sha256,,microsoft-threat-intel,2025-10-03
 ca4d4c4fc3e5d5cfa922b898f2d7411f03a446dddb139ba45dfd4f8f0018b64f,sha256,,"microsoft-security-research,microsoft-threat-intel",Amadey 5.63
 ccea4e1acc51ac43ba9da76ada00e7e308cc33d9c5c264dff82d1be83e957b88,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
+ce832350c165522db03db040ca07917976d1a91f97e7016ea36dcc6b53e0eb13,sha256,,microsoft-threat-intel,2026-09-21
 ce9ad5f6c12019f4aae5b189bd8ddf5bb09e75b06a0a587b25a855c65948c913,sha256,,"microsoft-security-research,microsoft-threat-intel",GigaWiper backdoor
 ceb3f7fe9a618ff29a21b126383c23900fad58d6ae2b5552d7e306e4b6acf4b0,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
-cf3f8160eb5a5580e0c35054847e3ac4d01e9fe74fab8bc12bf6e8a40bf696b2,sha256,,microsoft-threat-intel,autorun.dll loaded by legit EXE via DLL sideloading
-cf9fc891ea5ca5ecd8113ef3e69f6f52ff538b6cccbdaa9559106fc72bc6da30,sha256,,"microsoft-security-research,microsoft-threat-intel",Crypto Clipper Worm
-d14b80cbd1a19d4ad0473a0661297f8fdf598e81ff6c4ab24e212dcad2e54b3f,sha256,,"microsoft-security-research,microsoft-threat-intel",Crypto Clipper Worm
+cf50d73fa8117a758093b1344de41cd6a6ccddc645cdda1fa91a9264efe93956,sha256,,microsoft-threat-intel,Lite-Alert.ps1
+cf9fc891ea5ca5ecd8113ef3e69f6f52ff538b6cccbdaa9559106fc72bc6da30,sha256,,microsoft-security-research,Crypto Clipper Worm
+d14b80cbd1a19d4ad0473a0661297f8fdf598e81ff6c4ab24e212dcad2e54b3f,sha256,,microsoft-security-research,Crypto Clipper Worm
 d14ba95cdce1ef7dc9ad3ac74949ca5db38b27378ee30f30a23cf26f9e875a11,sha256,,"microsoft-security-research,microsoft-threat-intel","node.exe(v24.13.0-win-x64, 89.9 MB)"
 d232d82e410de12702a67c58acf927304ee42f3e6d81a9d71eca99f9052126db,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
+d2ed7a7bf4f8ac9c7969e9b3a07ebd4dda0d858f372c876ac0a041611698de9a,sha256,,microsoft-threat-intel,TrapWatch.ps1
 d3cb7ded277b49be06e6a1860f7c7e913e252802e9d32453a185e24797bf53ef,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
 d425e4583cc6185d41e95c45eda00550045a5d1919b9a012236a4520d009dbd7,sha256,,"microsoft-security-research,microsoft-threat-intel",2026-07-15
-d43bf94f0cb0ab97c88113b7e07d1a4024d1610617b5ad05882b1dbab89e15ba,sha256,,"microsoft-security-research,microsoft-threat-intel",Crypto Clipper Worm
+d43bf94f0cb0ab97c88113b7e07d1a4024d1610617b5ad05882b1dbab89e15ba,sha256,,microsoft-security-research,Crypto Clipper Worm
 d43c988d6f9cb355497696b580621fb1bdb7b6ed6d90f97520ecf6da5a1a41ff,sha256,,"microsoft-security-research,microsoft-threat-intel",Amadey 5.64
 d49cc01641c3045bf3119f9d71e7ffd29bfce32ca4b27cc96340716ed4d41cdc,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
-d5a97614d5319ce9c8e01fa0b4eb06fb5b9e54fa13b23d718174a1546444123b,sha256,,"microsoft-security-research,microsoft-threat-intel",index.js (from @redhat-cloud-services/frontend-components-testing-1.2.4)
-d8d170af3de17bb9b217c52aaaffdf9395f35ef015a57ef676e406c121e5e223,sha256,,"microsoft-security-research,microsoft-threat-intel",index.js (from @redhat-cloud-services/frontend-components-advisor-components-3.8.2)
+d5a97614d5319ce9c8e01fa0b4eb06fb5b9e54fa13b23d718174a1546444123b,sha256,,microsoft-security-research,index.js (from @redhat-cloud-services/frontend-components-testing-1.2.4)
+d8d170af3de17bb9b217c52aaaffdf9395f35ef015a57ef676e406c121e5e223,sha256,,microsoft-security-research,index.js (from @redhat-cloud-services/frontend-components-advisor-components-3.8.2)
+d94f75a70b5cabaf786ac57177ed841732e62bdcc9a29e06e5b41d9be567bcfa,sha256,,microsoft-threat-intel,SHA-256 for /dev/shm/.gs-0/gs-netcat_mini-linux-x86_64; Identified as HackTool:Linux/GsNetcat.A!MTB; hidden staging directory
 da4b72764ae929050353f3da759c839e2a061a8b9a8dd3c3b2e909d4a8a3291c,sha256,,"microsoft-security-research,microsoft-threat-intel",Campaign payload (Wave 1)
-db2d33c4e6e4a5c2263b56e8303c343305a94dde1fc2968304ba260acbbd9f9f,sha256,,microsoft-threat-intel,autorun.dll loaded by legit EXE via DLL sideloading
 db41e0da7ab3305be8d9720769c6950b4dc1c1984ef857d3310eb873a0fc7674,sha256,,"microsoft-security-research,microsoft-threat-intel",FlockWiper
 dd434f3ffcafeda538d43226665115ba136ad0fdb43dad8536e1368ca9a17b64,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
 dd98dbc1a55afe6fd0ed2ed53a79c76f6bde15081a0060422185b74eb1799ee4,sha256,,microsoft-threat-intel,Password protected email attachment with file namePayment Advice Note.zip; used in August campaign in which the actor introduces a new TTP of sending unique ZIP files to each target; Password: BirdMouseCrab
 dee5af1c0f76b45d28bafd6e60c07bb8e391d98addf81ef8f13d073acdb3c48a,sha256,,microsoft-threat-intel,de.sh
 df8221a933b38284ebdcb8bffc2df62123c9f5b5f421dd0b070e13e668b3eabf,sha256,,microsoft-threat-intel,Malicious DLL (dui70.dll)
-e021662a652ba95c8778b991056696ab3c9b0f60d5e23b1e6cf73c3847db6610,sha256,,microsoft-threat-intel,ScreenConnect file masquerading as a DLL
 e31e5da7c58a7e8f89f9629f095edd7d741a1fb0b85fcb39f3818dbd9497b1e3,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
 e842dd7642c8e04b5ec20b6393848a9c904e4832930950c16664fe7800ba382e,sha256,,microsoft-threat-intel,2026-05-21
 eb1b4be34d05b394fb74efdeb95faecd1d1963be6ecc1b9db2b4757b491f01f0,sha256,,microsoft-threat-intel,Malicious DLL (dui70.dll)
 ecb58cb29078d9646ad1dcdbe51526f2d9cfea06be5fb2ab183e8ecc3ab6bf15,sha256,,microsoft-threat-intel,JavaScript entry point; not a Visual Studio extension (VSIX) package hash
 ededeacf30e493dd632d477fe770ba419aa2848f685ea049381a0a8d2cc3e84d,sha256,,microsoft-threat-intel,Malicious DLL (dui70.dll)
-f0641e053e81f0d01fa46db35a83e0a34494886503086866d956d14e81fd3e1c,sha256,,"microsoft-security-research,microsoft-threat-intel",index.js (from @redhat-cloud-services/hcc-kessel-mcp-0.3.4)
+f0641e053e81f0d01fa46db35a83e0a34494886503086866d956d14e81fd3e1c,sha256,,microsoft-security-research,index.js (from @redhat-cloud-services/hcc-kessel-mcp-0.3.4)
 f094b8263471c7b76dbed03d420736449920368fa0eca2ed6b1aea2645138d97,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
 f326201269f1ee2f803ae435317507263bb6e0dbfdeb70bd1bb5446e2e46f001,sha256,,microsoft-threat-intel,Initial Access python script
-f3b54984caca95fd496bcfe5d7db1611b08d2f5b7d250b43b430e5d76393f9e0,sha256,,"microsoft-security-research,microsoft-threat-intel",Crypto Clipper Worm
+f3b54984caca95fd496bcfe5d7db1611b08d2f5b7d250b43b430e5d76393f9e0,sha256,,microsoft-security-research,Crypto Clipper Worm
 f622ed85ef31ad4ab973f4e74524866fe1bb44f0965ad2b2ad796cd657a05bfd,sha256,,"microsoft-security-research,microsoft-threat-intel",GigaWiper backdoor
 f629311734b7c6e6579f8e1d0e1e3f3bf72c9ac6c301b631ba4df7f393c41b14,sha256,,"microsoft-security-research,microsoft-threat-intel",Campaign payload (Wave 1)
 f64b88e9318bdf23f2dd119a0ce1dd1bdb3c8cd2e0e1e23ba3ef2e19072b79cc,sha256,,microsoft-threat-intel,2026-08-26T09:43:53
-f88258e21592084a2f93a572ade8f9b91c0cd0e242f5cf6121ed7bad0f7bdd1f,sha256,,"microsoft-security-research,microsoft-threat-intel",index.js (from @redhat-cloud-services/frontend-components-notifications-6.9.3)
+f88258e21592084a2f93a572ade8f9b91c0cd0e242f5cf6121ed7bad0f7bdd1f,sha256,,microsoft-security-research,index.js (from @redhat-cloud-services/frontend-components-notifications-6.9.3)
+f8b49891d15a578e4de28fecf99d0d78db6b2c3da81cd51c931b8d128e60c187,sha256,,microsoft-threat-intel,2026-09-21
+f95c4d029e6784e3849b4d1e2e2ae1a661187236ef7c5d487c71158a290a03b5,sha256,,microsoft-threat-intel,SHA-256 for /dev/shm/.gs-0/gs-netcat_mini-linux-aarch64; Identified as HackTool:Linux/GsNetcat.A!MTB; AArch64 payload
 fc96a04c615847f0fb1391f04d9d1aac7f78ddfb7d459168df0a4172b98354e2,sha256,,microsoft-threat-intel,2026-09-29T14:39:27
 fd3ca4007b225fdf8de7af4345a19179d5efa8c4bb9205f88cda806e5684b1eb,sha256,,"microsoft-security-research,microsoft-threat-intel",setup.mjs(.claudeand.vscoderepository loader)
-fe1033335a045c696c900d435119d210361966e2fb5cd1ba3382608cfa2c8e68,sha256,,microsoft-threat-intel,Gentlemen wallpaper Bitmap file
